@@ -5,14 +5,12 @@ plugins {
 
 android {
     namespace = "com.example.littlelemon"
-    compileSdk {
-        version = release(36)
-    }
+    compileSdk = libs.versions.android.compileSdk.get().toInt()
 
     defaultConfig {
         applicationId = "com.example.littlelemon"
-        minSdk = 31
-        targetSdk = 36
+        minSdk = libs.versions.android.minSdk.get().toInt()
+        targetSdk = libs.versions.android.targetSdk.get().toInt()
         versionCode = 1
         versionName = "1.0"
 
